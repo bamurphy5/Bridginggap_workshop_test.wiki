@@ -27,7 +27,7 @@ To check what the structure for your specific PC is, click on the windows button
 # 2. Open Docker Desktop and Modify Settings
 
 * Open Docker Desktop
-**_Windows users:_** you will need to do this by right-clicking on the docker app and selecting "Run as administrator". It is extremely important to always open Docker Desktop with admin privileges! Failure to do so can cause Docker Desktop to fail to start or repeatedly force quit soon after starting, as admin privileges are required for some of the Docker functionality.
+**_Windows users:_** you will need to do this by right-clicking on the docker app and selecting "Run as administrator". **It is extremely important to always open Docker Desktop with admin privileges!** Failure to do so can cause Docker Desktop to fail to start or repeatedly force quit soon after starting, as admin privileges are required for some of the Docker functionality.
 * Skip the tutorial.
 * Go to settings by clicking the gear symbol in the upper right-hand corner of the Docker app 
 * Select the "Resources" tab on the left-hand menu --> select the "Filesharing" tab on the left-hand menu under "Advanced"
