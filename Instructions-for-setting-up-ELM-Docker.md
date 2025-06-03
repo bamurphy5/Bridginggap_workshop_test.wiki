@@ -18,8 +18,31 @@ In the terminal window that opens up, you will type the below code but you need 
 
 `Add-LocalGroupMember -Group "docker-users" -Member "ornl\9v6"`
 
-To check what the structure for your specific PC is, click on the windows button in the bottom left hand corner. Select the gear symbol for settings. In the window that opens, select "Accounts" then click the "Your info" tab on the left-hand menu. You should see the information as part of your user profile. Don't forget to hit enter after you have put in the modified code before closing your terminal window!
+It should look like this:
 
 ![image](https://github.com/user-attachments/assets/54ac8dbc-42ec-47da-bbba-b29c01cf08ad)
 
+To check what the structure for your specific PC is, click on the windows button in the bottom left hand corner. Select the gear symbol for settings. In the window that opens, select "Accounts" then click the "Your info" tab on the left-hand menu. You should see the information as part of your user profile. Don't forget to hit enter after you have put in the modified code before closing your terminal window!
+
+# 2. Open Docker Desktop and Modify Settings
+
+* Open Docker Desktop
+**_Windows users:_** you will need to do this by right-clicking on the docker app and selecting "Run as administrator"
+* Skip the tutorial.
+* Go to settings by clicking the gear symbol in the upper right-hand corner of the Docker app 
+* Select the "Resources" tab on the left-hand menu --> select the "Filesharing" tab on the left-hand menu under "Advanced"
+* Under "Virtual file shares" add the pathway to your computer's main drive and select the "+" symbol. This enables Docker to access and write to your computer. 
+_**Windows users:**_ this will probably look like "C:\Users\username" where "username" is your local username on the computer
+_**Mac users:**_ this will probably look like "/Users/username" where "username" is your local username on the computer
+_**All users:**_ If you don't want to share your whole drive, you can also add only specific folders, e.g. "/Users/username/scratch"
+* Hit the button "Apply and restart" in the bottom right hand corner of the window.
+* When you're finished, your Resources file sharing table should look like the below Windows example image (with your username in place of '9v6')
+
+![image](https://github.com/user-attachments/assets/92b6d363-5ba4-4098-a146-8d69ee29540b)
+
+* Hit the 'X' in the upper right-hand corner to return to the main Docker screen.
+
+_Note: If a directory containing your user directory is already in the list, there is no need to add the additional directory, and in fact Docker will ignore the new addition. For example, if /Users is in the list, then there is no need to add /Users/username because in that case Docker would have already been given access to directories within /Users._
+
+Troubleshooting: If Docker Desktop fails to start or repeatedly force quits soon after starting, you may need to uninstall and reinstall the program. A very common mistake for Windows users is to forget to run with administrative privileges! Admin privileges are required for some of the backend functionality of Docker, this is an easy one to forget and even doing it once will muck things up for future runs. If this happens to you, the easiest thing to do is uninstall and reinstall Docker Desktop. For additional troubleshooting help visit https://docs.docker.com/desktop/troubleshoot-and-support/troubleshoot/topics/
 
