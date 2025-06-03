@@ -9,7 +9,7 @@ Docker and the ELM containers required for _Bridging the Gap: Flux Data Meets La
 **_Windows users:_** When prompted, **uncheck the box** for "Use WSL 2 instead of hyper-V (recommended)"
 * Close the installation box when it is done.
 
-_**Additional step for Windows users:**_ You will need to add your computer to the docker-users group. Do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell", open the app by right-clicking and choosing "Run as administrator." 
+_**Additional step for Windows users:**_ You will need to add your computer to the docker-users group. Do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell", open the app by right-clicking and choosing "Run as administrator."
 
 ![image](https://github.com/user-attachments/assets/9e7748f2-3774-4f17-bcf2-dd2e37aff02a)
 
@@ -27,7 +27,7 @@ To check what the structure for your specific PC is, click on the windows button
 # 2. Open Docker Desktop and Modify Settings
 
 * Open Docker Desktop
-**_Windows users:_** you will need to do this by right-clicking on the docker app and selecting "Run as administrator"
+**_Windows users:_** you will need to do this by right-clicking on the docker app and selecting "Run as administrator". It is extremely important to always open Docker Desktop with admin privileges! Failure to do so can cause Docker Desktop to fail to start or repeatedly force quit soon after starting, as admin privileges are required for some of the Docker functionality.
 * Skip the tutorial.
 * Go to settings by clicking the gear symbol in the upper right-hand corner of the Docker app 
 * Select the "Resources" tab on the left-hand menu --> select the "Filesharing" tab on the left-hand menu under "Advanced"
