@@ -35,12 +35,13 @@ When ELM is performing a quick run, you will see code moving through your termin
 
 ![image](https://github.com/user-attachments/assets/af761306-a5c4-4942-a556-fbe55b765b5f)
 
-If you navigate to the ELM output directory specified in the above image (/output/cime_run_dirs/OLMT_AK-K64G_ICB20TRCNPRDCTCBC/run) within Docker Desktop, you will see three new directories have been created to house your brand new ELM output. The directories follow a consistent naming convention; they use the prefix that was specified when submitting the run (--case_prefix=quick_run) followed by the site ID (--site_name=beo was specified, but OLMT internally matches the site tag 'beo' to a longer site name 'AK-BEOG'), and the last part of the directory name indicates which of the three simulation stages the output corresponds to. "*_ICB1850CNRDCTCBC_ad_spinup" is the output from the AD spin-up period, "*_ICB1850CNPRDCTCBC" is the output from the regular spin-up period, and "*_ICB20TRCNPRDCTCBC" is the output from the transient period. 
+If you navigate to the ELM output directory specified in the above image (/output/cime_run_dirs) within Docker Desktop, you will see three new directories have been created to house your brand new ELM output. The directories follow a consistent naming convention; they use the prefix that was specified when submitting the run (--case_prefix=quick_run) followed by the site ID (--site_name=beo was specified, but OLMT internally matches the site tag 'beo' to a longer site name 'AK-BEOG'), and the last part of the directory name indicates which of the three simulation stages the output corresponds to. "*_ICB1850CNRDCTCBC_ad_spinup" is the output from the AD spin-up period, "*_ICB1850CNPRDCTCBC" is the output from the regular spin-up period, and "*_ICB20TRCNPRDCTCBC" is the output from the transient period. 
 
 ![image](https://github.com/user-attachments/assets/b0cd2410-8d49-48e3-a43c-7aebc2667390)
 
+If you navigate into the transient output directory (/output/cime_run_dirs/quick_run_AK-BEOG_ICB20TRCNPRDCTCBC/run) and scroll down, you'll see a netcdf output file for each year of the transient simulation (in the red box below), this is what we will use for Tutorial 2. 
 
-
+![image](https://github.com/user-attachments/assets/2112dc72-74aa-4f16-9d69-f6f92cb0de47)
 
 
 
