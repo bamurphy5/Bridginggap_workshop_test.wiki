@@ -36,7 +36,54 @@ This workshop will use two Docker images, one for running ELM and one for analyz
 
 # Pre-workshop task: Setting up Docker Desktop 
 
-Step-by-step instructions for installing Docker Desktop and setting up your Docker computing environment are [available here](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Instructions-for-setting-up-ELM-Docker). In order to cover as much ground as possible during the three day workshop, we ask that you complete these instructions prior to the start of the workshop. If you encounter issues, reach out to Theresia Yazbeck or Bailey Murphy (meeting organizers coordinating the ELM-focused tutorial components) via Slack. 
+Step-by-step instructions for installing Docker Desktop and setting up your Docker computing environment are [available here](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Instructions-for-setting-up-ELM-Docker). In order to cover as much ground as possible during the three day workshop, we ask that you complete these instructions prior to the start of the workshop. If you encounter issues, reach out to Theresia Yazbeck or Bailey Murphy (meeting organizers coordinating the ELM-focused tutorial components) via Slack. There will also be an optional help session on day 1 of the workshop (8/6/25) from 4:30-5:00 PST.
+
+
+***
+
+# Workshop Tutorials
+
+The modeling component of this workshop includes four hands-on tutorials: 1) Running ELM simulations in Docker, 2) Visualizing ELM output and comparing to flux tower data, 3) Restarting a transient ELM run and changing parameter values, and 4) Comparing parameterized ELM output to tower data and evaluating changes.
+
+## **Tutorial 1:** Running ELM simulations in Docker
+
+This tutorial walks through the steps involved in running an ELM point simulation at one of the FLUXNET sites in Docker. This tutorial includes options for quick, intermediate, and regular duration runs. Click the link below to access Tutorial 1.
+
+Tutorial 1: Running ELM simulations in Docker **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
+
+## **Tutorial 2:** Visualizing ELM output and comparing to flux tower data
+
+This tutorial contains instructions for opening Jupyter-Lab in Docker, analyzing ELM output, and comparing to eddy covariance flux tower data using a series of provided scripts. 
+
+Tutorial 2: Visualizing ELM output and comparing to flux tower data **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
+
+## **Tutorial 3:** Restarting a transient ELM run and changing parameter values
+
+This tutorial walks through how to restart an ELM run from previously generated history files to simulate a new transient period, and how to modify parameter values in ELM. 
+
+Tutorial 3: Restarting a transient ELM run and changing parameter values **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
+
+## **Tutorial 4:** Comparing parameterized ELM output to tower data and evaluating changes
+
+This tutorial expands on Tutorial 2 to compare ELM output from simulations with adjusted parameter values to default ELM output and flux tower data. 
+
+Tutorial 4: Comparing parameterized ELM output to tower data and evaluating changes **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
+
+
+***
+
+# Additional challenges
+
+Given the diversity of workshop participant experiences, some of you might have time/interest in exploring additional challenges. Below are links to expanded tutorials on topics such as modifying ELM surface input files with site-specific data (soils, PFTs, etc.), running ELM simulations with perturbed meteorological forcing, and running ELM with tower-provided meteorological forcing. 
+
+* Modifying ELM surface input files **INSERT LINK ONCE CREATED**!!!!!!!!!!!!!!!!!!!!!!!!
+* ELM simulations with perturbed meteorological forcing **INSERT LINK ONCE CREATED**!!!!!!!!!!!!!!!!!!!!!!!!
+* ELM simulations with tower-provided meteorological forcing **INSERT LINK ONCE CREATED**!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+
+
+
 
 
 
