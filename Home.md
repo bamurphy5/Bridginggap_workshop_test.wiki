@@ -53,19 +53,19 @@ Tutorial 1: Running ELM simulations in Docker **INSERT LINK WHEN READY**!!!!!!!!
 
 ## **Tutorial 2:** Visualizing ELM output and comparing to flux tower data
 
-This tutorial contains instructions for opening Jupyter-Lab in Docker, analyzing ELM output, and comparing to eddy covariance flux tower data using a series of provided scripts. 
+This tutorial contains instructions for opening Jupyter-Lab in Docker, analyzing ELM output, and comparing to eddy covariance flux tower data using a series of provided scripts. Click the link below to access Tutorial 2.
 
 Tutorial 2: Visualizing ELM output and comparing to flux tower data **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
 
 ## **Tutorial 3:** Restarting a transient ELM run and changing parameter values
 
-This tutorial walks through how to restart an ELM run from previously generated history files to simulate a new transient period, and how to modify parameter values in ELM. 
+This tutorial walks through how to restart an ELM run from previously generated history files to simulate a new transient period, and how to modify parameter values in ELM. Click the link below to access Tutorial 3.
 
 Tutorial 3: Restarting a transient ELM run and changing parameter values **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
 
 ## **Tutorial 4:** Comparing parameterized ELM output to tower data and evaluating changes
 
-This tutorial expands on Tutorial 2 to compare ELM output from simulations with adjusted parameter values to default ELM output and flux tower data. 
+This tutorial expands on Tutorial 2 to compare ELM output from simulations with adjusted parameter values to default ELM output and flux tower data. Click the link below to access Tutorial 4. 
 
 Tutorial 4: Comparing parameterized ELM output to tower data and evaluating changes **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
 
