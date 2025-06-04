@@ -26,7 +26,9 @@ It should look like this:
 
 ![image](https://github.com/user-attachments/assets/54ac8dbc-42ec-47da-bbba-b29c01cf08ad)
 
-To check what the structure for your specific PC is, click on the windows button in the bottom left hand corner. Select the gear symbol for settings. In the window that opens, select "Accounts" then click the "Your info" tab on the left-hand menu. You should see the information as part of your user profile. Don't forget to hit enter after you have put in the modified code before closing your terminal window!
+To check what the structure for your specific PC is, click on the windows button in the bottom left hand corner. Select the gear symbol for settings. In the window that opens, select "Accounts" then click the "Your info" tab on the left-hand menu. You should see the information as part of your user profile. 
+
+Don't forget to hit enter after you have put in the modified code before closing your terminal window!
 
 
 ***
