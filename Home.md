@@ -47,7 +47,7 @@ The modeling component of this workshop includes four hands-on tutorials: 1) Run
 
 ## **Tutorial 1:** Running ELM simulations in Docker
 
-This tutorial walks through the steps involved in running an ELM point simulation at one of the FLUXNET sites in Docker. This tutorial includes options for quick, intermediate, and regular duration runs. Click the link below to access Tutorial 1.
+This tutorial walks through the steps involved in running an ELM point simulation at one of the FLUXNET sites in Docker using the Offline Model Testbed (OLMT). This tutorial includes options for quick, intermediate, and regular duration runs. Click the link below to access Tutorial 1.
 
 Tutorial 1: Running ELM simulations in Docker **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
 
