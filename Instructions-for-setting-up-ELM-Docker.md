@@ -1,6 +1,6 @@
 *These instructions are adapted from the Next Generation Ecosystem Experiment in the Arctic (NGEE Arctic) ELM ModEx 2022 workshop (https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
 
-Docker and the ELM containers required for _Bridging the Gap: Flux Data Meets Land Surface Models_ should be set up in advance of the workshop. There will be an optional help session on day 1 of the workshop (8/6/25) from 4:30-5:00 PST. If you encounter issues or have questions related to setting up Docker on your computer, please reach out for help via the workshop Slack channel **INFO HERE** :)
+Docker and the ELM containers required for _Bridging the Gap: Flux Data Meets Land Surface Models_ should be set up in advance of the workshop. If you encounter issues or have questions related to setting up Docker on your computer, please reach out for help via the workshop Slack channel **INFO HERE** :) There will also be an optional help session on day 1 of the workshop (8/6/25) from 4:30-5:00 PST.
 
 
 ***
