@@ -140,5 +140,6 @@ If everything has proceeded successfully, at this point you should have two prim
 
 ![image](https://github.com/user-attachments/assets/0336db60-5121-4a05-a488-c8375e52d914)
 
-# HOORAY YOU DID IT! You're all set for the _Bridging the Gap: Flux Data Meets Land Surface Models_ workshop :)
+# HOORAY YOU DID IT! 
+## You're all set for the _Bridging the Gap: Flux Data Meets Land Surface Models_ workshop :)
 
