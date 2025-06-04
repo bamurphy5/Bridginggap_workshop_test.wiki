@@ -14,6 +14,10 @@ We'll be using Slack to facilitate communication throughout this workshop. Pleas
 
 Click HERE to join the _Bridging the Gap: Flux Data Meets Land Surface Models_ workshop Slack **UPDATE WITH LINK ONCE SET UP**!!!!!!!!!!!!!!
 
+
+***
+
+
 # What is Docker?
 
 Docker is an open-source platform that "helps developers build, share, run, and verify applications anywhere without tedious environment configuration or management." Essentially it allows programmers to develop and test applications in self-contained computing environments (aptly named 'containers') that run on the host operating system. Applications (which includes things like land surface models!) are packaged in containers along with all the necessary code, packages, data, and libraries that are required to run and work with them, and those containers can easily be shared and used by other programmers/scientists that may have different computing environments. The container approach is especially useful for land surface modeling because land surface models often have complex dependencies and require specific versions of packages or modules for the model to compile successfully and run smoothly.
@@ -32,7 +36,7 @@ This workshop will use two Docker images, one for running ELM and one for analyz
 
 # Pre-workshop task: Setting up Docker Desktop 
 
-Step-by-step instructions for installing Docker Desktop and setting up your Docker computing environment are available here. In order to cover as much ground as possible during the three day workshop, we ask that you complete these instructions prior to the start of the workshop. If you encounter issues, reach out to Theresia Yazbeck or Bailey Murphy (meeting organizers coordinating the ELM-focused tutorial components) via Slack. 
+Step-by-step instructions for installing Docker Desktop and setting up your Docker computing environment are [available here](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Instructions-for-setting-up-ELM-Docker). In order to cover as much ground as possible during the three day workshop, we ask that you complete these instructions prior to the start of the workshop. If you encounter issues, reach out to Theresia Yazbeck or Bailey Murphy (meeting organizers coordinating the ELM-focused tutorial components) via Slack. 
 
 
 
