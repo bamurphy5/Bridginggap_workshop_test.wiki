@@ -44,5 +44,7 @@ If you navigate into the transient output directory (/output/cime_run_dirs/quick
 ![image](https://github.com/user-attachments/assets/2112dc72-74aa-4f16-9d69-f6f92cb0de47)
 
 
+# Option 2: Regular run (~2+ hour/site)
 
+# Option 3: Intermediate run (~20 min/site)
 
