@@ -13,7 +13,7 @@ The simulations are controlled by a wrapper script that utilizes OLMT, developed
 
 * To perform a quick run for a single site, you can copy and paste the following code in your terminal window and hit enter.
 
-`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/**OLMT_docker_example.sh** **--site_name=beo** --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5 --case_prefix=quick_run`
+`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5 --case_prefix=quick_run`
 
 Below is a breakdown of what each part of the code above is doing.
 
@@ -46,7 +46,7 @@ If you navigate into the transient output directory (/output/cime_run_dirs/quick
 
 # Option 2: Regular run (~2+ hours/site)
 
-`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/**OLMT_docker_example.sh** **--site_name=beo** --ad_spinup_years=200 --final_spinup_years=600`
+`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600`
 
 Note that compared to the quick run scenario, in this run command ad_spinup_years was increased from 20 to 200 years, final_spinup_years was increased from 30 to 600 years, and transient_years was not specified, so it defaults to the full transient duration of 165 years (1850-2015).
 
@@ -54,7 +54,7 @@ When ELM is performing a long run, you will see code moving through your termina
 
 # Option 3: Intermediate run (~20 min/site)
 
-`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/**OLMT_docker_example.sh --site_name=beo** --ad_spinup_years=20 --final_spinup_years=30 --transient_years=50 --case_prefix=intermediate_run`
+`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=50 --case_prefix=intermediate_run`
 
 Scroll through the code above and see if you can piece out how different the ad_spinup, final_spinup, and transient period are for this version of the simulation compared to the quick and regular runs described above.
 
