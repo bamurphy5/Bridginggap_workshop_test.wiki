@@ -8,7 +8,7 @@ For this tutorial, we'll utilize Jupyter-Lab to visualize ELM output. EXPAND THI
 
 Jupyter-Lab exists within the Docker container you've already set up, to use it you need to initialize the Jupyter-Lab environment within Docker. To do this, run the following code in a terminal window:
 
-`docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output yuanfornl/elm_docker2025:latest:elmlab_3.3.2`
+`docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output yuanfornl/elm_simulation_tools:elmlab_3.3.2`
 
 SCREENSHOT SHOWING WHAT THE DIFFERENT PARTS OF THE CODE DO!!!!!!!!!!!!!!!!
 
