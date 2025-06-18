@@ -13,7 +13,7 @@ The simulations are controlled by a wrapper script that utilizes OLMT, developed
 
 * To perform a quick run for a single site, you can copy and paste the following code in your terminal window and hit enter.
 
-`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5 --case_prefix=quick_run`
+`docker run --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/full_run.sh --site_name=USHa1 --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5 --case_prefix=quick_run`
 
 Below is a breakdown of what each part of the code above is doing.
 
@@ -26,16 +26,16 @@ Below is a breakdown of what each part of the code above is doing.
 ![image](https://github.com/user-attachments/assets/134b394e-c67a-4e7a-a1ad-93f2720e977a)
 
 The example code provided submits a simulation for the **Barrow Environmental Observatory (BEO) site (--site_name=beo)**, if you want to submit a run for one of the other FLUXNET sites you'll need to adjust the site_name tag.
-* For simulations at the [ARM Southern Great Plains Site (US-ARM)](https://fluxnet.org/sites/siteinfo/US-ARM): --site_name=ENTER SITE CODE HERE!!!!!!!!!!!!
-* For simulations at the [Santarem-Km67-Primary Forest Site (BR-Sa1)](https://fluxnet.org/sites/siteinfo/BR-Sa1): --site_name=ENTER SITE CODE HERE!!!!!!!!!!!!
-* For simulations at the [Harvard Forest EMS Tower Site (US-Ha1)](https://fluxnet.org/sites/siteinfo/US-Ha1): --site_name=ENTER SITE CODE HERE!!!!!!!!!!!!
-* For simulations at the [Sylvania Wilderness Area Site (US-Syv)](https://fluxnet.org/sites/siteinfo/US-Syv): --site_name=ENTER SITE CODE HERE!!!!!!!!!!!!
+* For simulations at the [ARM Southern Great Plains Site (US-ARM)](https://fluxnet.org/sites/siteinfo/US-ARM): --site_name=USARM
+* For simulations at the [Santarem-Km67-Primary Forest Site (BR-Sa1)](https://fluxnet.org/sites/siteinfo/BR-Sa1): --site_name=BRSa1
+* For simulations at the [Harvard Forest EMS Tower Site (US-Ha1)](https://fluxnet.org/sites/siteinfo/US-Ha1): --site_name=USHa1
+* For simulations at the [Sylvania Wilderness Area Site (US-Syv)](https://fluxnet.org/sites/siteinfo/US-Syv): --site_name=USSyv
 
 When ELM is performing a quick run, you will see code moving through your terminal window with a few stops and starts. When the run is complete the terminal window will look like this:
 
 ![image](https://github.com/user-attachments/assets/af761306-a5c4-4942-a556-fbe55b765b5f)
 
-If you navigate to the ELM output directory specified in the above image (/output/cime_run_dirs) within Docker Desktop, you will see three new directories have been created to house your brand new ELM output. The directories follow a consistent naming convention; they use the prefix that was specified when submitting the run (--case_prefix=quick_run) followed by the site ID **(--site_name=beo was specified, but OLMT internally matches the site tag 'beo' to a longer site name 'AK-BEOG')**, and the last part of the directory name indicates which of the three simulation stages the output corresponds to. "*_ICB1850CNRDCTCBC_ad_spinup" is the output from the AD spin-up period, "*_ICB1850CNPRDCTCBC" is the output from the regular spin-up period, and "*_ICB20TRCNPRDCTCBC" is the output from the transient period. 
+If you navigate to the ELM output directory specified in the above image (/output/cime_run_dirs) within Docker Desktop, you will see three new directories have been created to house your brand new ELM output. The directories follow a consistent naming convention; they use the prefix that was specified when submitting the run (--case_prefix=quick_run) followed by the site ID (--site_name=beo was specified, but OLMT internally matches the site tag 'beo' to a longer site name 'AK-BEOG'), and the last part of the directory name indicates which of the three simulation stages the output corresponds to. "*_ICB1850CNRDCTCBC_ad_spinup" is the output from the AD spin-up period, "*_ICB1850CNPRDCTCBC" is the output from the regular spin-up period, and "*_ICB20TRCNPRDCTCBC" is the output from the transient period. 
 
 ![image](https://github.com/user-attachments/assets/b0cd2410-8d49-48e3-a43c-7aebc2667390)
 
@@ -46,7 +46,7 @@ If you navigate into the transient output directory (/output/cime_run_dirs/quick
 
 # Option 2: Regular run (~2+ hours/site)
 
-`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600`
+`docker run --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/full_run.sh --site_name=USHa1 --ad_spinup_years=200 --final_spinup_years=600`
 
 Note that compared to the quick run scenario, in this run command ad_spinup_years was increased from 20 to 200 years, final_spinup_years was increased from 30 to 600 years, and transient_years was not specified, so it defaults to the full transient duration of 165 years (1850-2015).
 
@@ -54,7 +54,7 @@ When ELM is performing a long run, you will see code moving through your termina
 
 # Option 3: Intermediate run (~20 min/site)
 
-`docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=50 --case_prefix=intermediate_run`
+`docker run --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output yuanfornl/elm_docker2025:latest /scripts/full_run.sh --site_name=USHa1 --ad_spinup_years=20 --final_spinup_years=30 --transient_years=50 --case_prefix=intermediate_run`
 
 Scroll through the code above and see if you can piece out how different the ad_spinup, final_spinup, and transient period are for this version of the simulation compared to the quick and regular runs described above.
 
