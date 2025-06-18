@@ -67,7 +67,7 @@ Tutorial 3: [Restarting a transient ELM run and changing parameter values](https
 
 This tutorial expands on Tutorial 2 to compare ELM output from simulations with adjusted parameter values to default ELM output and flux tower data, as well as conducting basic model evaluation. Click the link below to access Tutorial 4. 
 
-Tutorial 4: Comparing parameterized ELM output to tower data and evaluating changes **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
+Tutorial 4: [Comparing parameterized ELM output to tower data and evaluating model performance](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-4:-Comparing-parameterized-ELM-output-to-tower-data-and-evaluating-model-performance) 
 
 
 ***
