@@ -61,7 +61,7 @@ Tutorial 2: [Visualizing ELM output and comparing to flux tower data](https://gi
 
 This tutorial walks through how to restart an ELM run from previously generated history files to simulate a new transient period, and how to modify parameter values in ELM. Click the link below to access Tutorial 3.
 
-Tutorial 3: Restarting a transient ELM run and changing parameter values **INSERT LINK WHEN READY**!!!!!!!!!!!!!!!!!!!!!!!
+Tutorial 3: [Restarting a transient ELM run and changing parameter values](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-3:-Restarting-a-transient-ELM-run-and-changing-parameter-values)
 
 ## **Tutorial 4:** Comparing parameterized ELM output to tower data and evaluating changes
 
