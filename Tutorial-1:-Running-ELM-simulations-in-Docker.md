@@ -64,7 +64,7 @@ Scroll through the code above and see if you can piece out how different the ad_
 
 You've now completed quick, intermediate, and regular duration ELM simulations. Looking in Docker Desktop, you should be able to see that a volume has been generated for each simulation. Next, we'll take a look at the model output from these simulations using Jupyter-Lab notebooks. 
 
-Click [HERE](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-2:-Visualizing-ELM-output-and-comparing-to-flux-tower-data) to progress to Tutorial 2. 
+Click [HERE](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-2:-Visualizing-ELM-output) to progress to Tutorial 2. 
 
 
 
