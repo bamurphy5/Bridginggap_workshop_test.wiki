@@ -1,7 +1,4 @@
-THERE'S CURRENTLY NO ACTUAL FLUX DATA COMPARISON IN THIS TUTORIAL, NEED TO LINK THE R TUTORIAL THE FLUX TEAM IS WORKING ON AT THE BOTTOM AND ADD INSTRUCTIONS FOR IT TO LEAD INTO THAT!!!!!!!!!!!!!!!!!!
-
-
-For this tutorial, we'll utilize Jupyter-Lab to visualize ELM output. EXPAND THIS INFO.
+For this tutorial, we'll utilize Jupyter-Lab to visualize ELM output. 
 
 
 ***
