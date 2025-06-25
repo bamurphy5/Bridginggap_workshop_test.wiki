@@ -55,7 +55,7 @@ Tutorial 1: [Running ELM simulations in Docker](https://github.com/bamurphy5/Bri
 
 This tutorial contains instructions for opening Jupyter-Lab in Docker, analyzing ELM output, and comparing to eddy covariance flux tower data using a series of provided scripts. Click the link below to access Tutorial 2.
 
-Tutorial 2: [Visualizing ELM output and comparing to flux tower data](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-2:-Visualizing-ELM-output) 
+Tutorial 2: [Visualizing ELM output](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-2:-Visualizing-ELM-output) 
 
 ## **Tutorial 3:** Restarting a transient ELM run and changing parameter values
 
@@ -72,13 +72,7 @@ Tutorial 4: [Comparing parameterized ELM output to tower data and evaluating mod
 
 ***
 
-# Additional challenges
 
-Given the diversity of workshop participant experiences, some of you might have time/interest in exploring additional challenges. Below are links to expanded tutorials on topics such as modifying ELM surface input files with site-specific data (soils, PFTs, etc.), running ELM simulations with perturbed meteorological forcing, and running ELM with tower-provided meteorological forcing. 
-
-* Modifying ELM surface input files **INSERT LINK ONCE CREATED**!!!!!!!!!!!!!!!!!!!!!!!!
-* ELM simulations with perturbed meteorological forcing **INSERT LINK ONCE CREATED**!!!!!!!!!!!!!!!!!!!!!!!!
-* ELM simulations with tower-provided meteorological forcing **INSERT LINK ONCE CREATED**!!!!!!!!!!!!!!!!!!!!!!!!
 
 
 
