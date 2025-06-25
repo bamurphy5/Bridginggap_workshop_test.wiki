@@ -43,7 +43,7 @@ Step-by-step instructions for installing Docker Desktop and setting up your Dock
 
 # Workshop Tutorials
 
-The modeling component of this workshop includes four hands-on tutorials: 1) Running ELM simulations in Docker, 2) Visualizing ELM output and comparing to flux tower data, 3) Restarting a transient ELM run and changing parameter values, and 4) Comparing parameterized ELM output to tower data and evaluating changes.
+The modeling component of this workshop includes four hands-on tutorials: 1) Running ELM simulations in Docker, 2) Visualizing ELM output, 3) Restarting a transient ELM run and changing parameter values, and 4) Comparing parameterized ELM output to tower data and evaluating changes.
 
 ## **Tutorial 1:** Running ELM simulations in Docker
 
