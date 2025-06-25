@@ -53,6 +53,7 @@ From here, you can follow the tutorial in the python notebook as it takes you th
 
 ![image](https://github.com/user-attachments/assets/da6b3416-64f6-40d2-8828-e8c39371a2b5)
 
+From the dropdown menu you'll select which ELM output variable you want to investigate. Variables are listed using the abbreviations recognized by ELM (e.g. "GPP" is "gross primary production"), you can check out the long names and units for the different variables [here.](https://github.com/bamurphy5/Bridginggap_workshop_test/blob/main/ELM2022_AKSP_CNLwatershed.h0_metadata.txt). Some common ones of interest for comparing to flux tower measurements include GPP, NEE (net ecosystem exchange), ER (ecosystem respiration), and FCH4 (methane flux).
 
 You can save a csv file of a particular variable by using the to_dataframe.to_csv() method in python - assuming your variable is contained in an array called _vardata_, you can use `vardata.to_dataframe().to_csv("output_filename.csv")`
 
