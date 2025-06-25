@@ -40,9 +40,9 @@ At this point, you should have two terminal windows open: one that restarted the
 
 In the JupyterLab environment, click the _home_ folder icon at the top of the left-hand menu so that the subfolders _inputdata_, _output scripts_, and _work_ are visible.
 
-Open the _work_ folder, then open the _US-Ha1_ subfolder (or whatever your site name is) and double click on the _"clm_params.txt"_ file to open it. This file contains information on the flexible parameters (_variables_) in ELM that can be directly edited by users. The workspace on the right should look like this:
+Open the _work_ folder, then open the _US-Ha1_ subfolder (or whatever your site name is) and double click on the _"clm_params.txt"_ file to open it. This file contains information on the flexible parameters (_variables_) in ELM that can be directly edited by users. The workspace should look like this:
 
-ENTER SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/df7fe003-b285-4f45-904d-b887840ee083)
 
 
 Variables are defined for specific ‘dimensions’, the dimension options are ‘allpfts’, ‘pft’, ‘soilorder’, ‘levgrnd’, and ‘string_length’. ‘allpfts’ means a variable value is applied to all pfts that are being simulated, as in it can’t have unique values for different pfts. ‘pft’ means that a variable has unique values for each pft (or it can at least, you could also set them all to the same value). ‘soilorder’ means a variable can have different values for different soil orders (soil order meaning gelisol, andisol, etc.). ‘levgrnd’ means a variable can have different values by soil layer (biogeochemistry is defined for the top 10 soil layers, but there are 15 total layers). ‘string_length’ is the number of characters a string can have. This is done because some variables only matter for certain dimensions, for example a variable like ‘pftpar28’, the minimum coldest monthly mean temp that a plant can survive at, needs to be specified for each pft but it doesn’t connect to soil layers so it doesn’t need to be specified for each soil layer as well.
