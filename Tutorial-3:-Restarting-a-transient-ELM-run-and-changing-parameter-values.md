@@ -8,11 +8,11 @@ Make a new workspace volume named "elmwork" by running the following code in a t
 
 # Step 2: Restart an ELM simulation to produce additional years of new transient data
 
-To alleviate potential time constraints, we've completed ELM simulations in advance at each of the four FLUXNET sites with full AD and regular spin-up periods, and with transient periods extending to 2000. We'll complete this step of the tutorial using these pre-prepared files. When running an ELM simulation, in addition to the annual netcdf files that are created in the transient output directory (e.g. /output/cime_run_dirs/quick_run_AK-BEOG_ICB20TRCNPRDCTCBC/run) that we use for analysis (e.g. quick_run_AK-BEOG_ICB20TRCNPRDCTCBC.h0.1999-01-01-00000.nc), there is a similarly named restart file that is output for the last year of the simulated transient period with an 'r' in place of 'h0' in the file name. This is what we'll use for restarting a previous ELM simulation to produce additional years of transient data.
+To alleviate potential time constraints, we've completed ELM simulations in advance at each of the four FLUXNET sites with full AD and regular spin-up periods, and with transient periods extending to 2000. We'll complete this step of the tutorial using these pre-prepared files. When running an ELM simulation, in addition to the annual netcdf files that are created in the transient output directory (e.g. /output/cime_run_dirs/quick_run_US-Ha1_ICB20TRCNPRDCTCBC/run) that we use for analysis (e.g. quick_run_US-Ha1_ICB20TRCNPRDCTCBC.h0.1999-01-01-00000.nc), there is a similarly named restart file that is output for the last year of the simulated transient period with an 'r' in place of 'h0' in the file name. This is what we'll use for restarting a previous ELM simulation to produce additional years of transient data.
 
 Run the following code in the terminal window:
 
-`docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ yuanfornl/elm_docker2025:latest /bin/bash /scripts/restart_trans_run.sh --transient_years=16 --case_prefix=Trans --site_name=USHa1 --init_ncfile=/tools/OLMT/examples/full_run_US-Ha1_ICB20TRCNPRDCTCBC.elm.r.2000-01-01-00000.nc `
+`docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ yuanfornl/elm_docker2025:latest /bin/bash /scripts/restart_trans_run.sh --transient_years=16 --case_prefix=Rest_Trans --site_name=USHa1`
 
 SCREENSHOT SHOWING WHAT EACH PART OF THIS CODE IS DOING!!!!!!!!!!!!!!!!!
 
