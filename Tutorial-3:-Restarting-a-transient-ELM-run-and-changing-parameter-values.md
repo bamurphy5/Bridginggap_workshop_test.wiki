@@ -24,13 +24,11 @@ Once the additional years have been simulated, your terminal will display the me
 
 # Step 3: Examine your new transient output
 
-Open a new terminal window and run the following following command to start communication between Docker and Jupyter-Lab notebook.
+In your terminal window run the following following command to start communication between Docker and Jupyter-Lab notebook.
 
 `docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 yuanfornl/elm_simulation_tools:elmlab_3.3.2`
 
 When this code has run successfully, the terminal window will provide two URLs, either of which can be copied and pasted into a browser window to open Jupyter-Lab notebook.
-
-INSERT SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 In Jupyter-Lab notebook, navigate to the scripts folder in the left-hand menu, and double click to open the notebook _"plot_ELM_variable_2D.ipynb"_ _*Remember that you might have to expand the width of of the left-hand menu in order to read the full names of all the notebooks_
 
