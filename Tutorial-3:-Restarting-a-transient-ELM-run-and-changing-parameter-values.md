@@ -30,7 +30,7 @@ In your terminal window run the following following command to start communicati
 
 When this code has run successfully, the terminal window will provide two URLs, either of which can be copied and pasted into a browser window to open Jupyter-Lab notebook.
 
-In Jupyter-Lab notebook, navigate to the scripts folder in the left-hand menu, and double click to open the notebook _"plot_ELM_variable_2D.ipynb"_ _*Remember that you might have to expand the width of of the left-hand menu in order to read the full names of all the notebooks_
+In Jupyter-Lab notebook, navigate to the scripts folder in the left-hand menu, and double click to open the notebook _"plot_ELM_variable_2D.ipynb"_ 
 
 In the main Jupyter-Lab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the Jupyter-Lab notebook to plot a selected variable from your new transient run. Note that there are a few dropdown menus in the Jupyter-Lab notebook that allow you to to select output from different simulation runs, look at data for all PFTs combined or individually, and choose specific years of transient data as well as specific output variables to explore.
 
