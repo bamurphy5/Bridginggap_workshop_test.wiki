@@ -82,15 +82,15 @@ The modified _clm_params.txt_ will be used to overwrite _clm_params.nc_ when you
 
 Now that the parameter value for _slatop_ has been modified, we want to rerun the transient simulation with this new parameter in the mix. To do this, locate the terminal window where you ran the last transient restart in step 2. Copy and paste the following command to restart the simulation using the _restart_trans_run.sh_ command. 
 
-Note that this time we are specifying a new prefix to be assigned to the output (_"Trans_SLA"_) so this run can be differentiated from the earlier transient restart run that used the default prefix (_"Trans"_).
+Note that this time we are specifying a new prefix to be assigned to the output (_"Trans_mod"_) so this run can be differentiated from the earlier transient restart run that used the default prefix (_"Trans"_).
 
-`docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ yuanfornl/elm_docker2025:latest /bin/bash /tools/OLMT/examples/restart_trans_run.sh --transient_years=1 --case_prefix=Trans_SLA`
+`docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ yuanfornl/elm_docker2025:latest /bin/bash /tools/OLMT/examples/restart_trans_run.sh --transient_years=1 --case_prefix=Trans_mod`
 
 # Step 6: Visualizing the newly simulated ELM output
 
 * In the browser window that has the Jupyter-Lab environment open, go to the notebook _"Plot_ELM_variable_2D.ipynb"_ again.
 * Click the circular arrow button near the run button to restart the kernel. This will allow the notebook to restart communication with docker and access the new simulation data you just produced.
-* This time, you will want to select the output data from the simulation we just ran with a new _slatop_ parameter value. Remember that this will have the prefix "Trans_SLA" since we specified that in the transient restart command.
+* This time, you will want to select the output data from the simulation we just ran with a new _slatop_ parameter value. Remember that this will have the prefix "Trans_mod" since we specified that in the transient restart command.
 * Click around and explore some of the output variables to see how they were impacted by this change by alternating between the output from the original transient simulation and the new SLA transient run simulation. Make sure that whenever you change a dropdown menu option or a radio button, you do so when the blue progress bar was ABOVE the section of code you are choosing a new option for. If you hit run, the blue sidebar moves down, and the "old" section for the dropdown menu or the radio button shows up again then the code did not run with your new selection in place. Reselect and hit run again. If your run button disappears in the Jupyter-Lab notebook (annoying bug that we have noticed occasionally creeps in) then you should go to the menu button and select _"run selected cells"_ or _"run selected cell and all cells below"_ depending on whether you want to progress forward by one step or move through to the end of the notebook.
 * The default output variable to look at is _GPP_ but another interesting one to explore is _TLAI_ (total projected leaf area index).
 __If we put these graphs side by side, we can see what differed between the two simulations. 
