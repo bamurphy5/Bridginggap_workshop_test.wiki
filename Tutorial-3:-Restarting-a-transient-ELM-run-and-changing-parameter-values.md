@@ -47,9 +47,10 @@ Open the _work_ folder, then open the _US-Ha1_ subfolder (or whatever your site 
 
 Variables are defined for specific ‘dimensions’, the dimension options are ‘allpfts’, ‘pft’, ‘soilorder’, ‘levgrnd’, and ‘string_length’. ‘allpfts’ means a variable value is applied to all pfts that are being simulated, as in it can’t have unique values for different pfts. ‘pft’ means that a variable has unique values for each pft (or it can at least, you could also set them all to the same value). ‘soilorder’ means a variable can have different values for different soil orders (soil order meaning gelisol, andisol, etc.). ‘levgrnd’ means a variable can have different values by soil layer (biogeochemistry is defined for the top 10 soil layers, but there are 15 total layers). ‘string_length’ is the number of characters a string can have. This is done because some variables only matter for certain dimensions, for example a variable like ‘pftpar28’, the minimum coldest monthly mean temp that a plant can survive at, needs to be specified for each pft but it doesn’t connect to soil layers so it doesn’t need to be specified for each soil layer as well.
 
-In the clm_params.txt file, scroll down to lines INSERT LINE NUMBERS!!!!!. These have the header "slatop" and are highlighted purple in the image below. This is where the parameter is described.
+In the clm_params.txt file, scroll down to lines 170-173, which have the header "slatop". This is where the parameter "slatop" is described.
 
-INSERT SCREENSHOT OF SLATOP!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/f77fac7e-2dc8-40e9-ab88-adaf063bdbcc)
+
 
 For each variable, the following information is provided:
 * Data type (“double” in example screenshot below, other options might include “char” for character string, “int” for integer, etc.)
@@ -59,13 +60,14 @@ For each variable, the following information is provided:
 * The long name for the variable 
 * Some variables also specify the coordinates that the parameter is applied to (‘pftname’), this relates it to a pft name (like broadleaf_deciduous_boreal_shrub) instead of just a pft number associated with that pft (#12 for example)
 
-Scroll to lines INSERT LINE NUMBERS!!!!!. This is where you can what the _pftname_ coordinate options are. There are 25 pft names given because in this branch of ELM there are 25 pft options that can be used. 
+Scroll to lines 1104-1129. This is where you can what the _pftname_ coordinate options are. There are 25 pft names given because in this branch of ELM there are 25 pft options that can be used. 
 
-INSERT SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/3384301c-e11a-49dc-8cd8-417abbe0d3d9)
 
-Now scroll to lines INSERT LINE NUMBERS!!!!!. You will see a list of 25 values for _slatop_, one for each pft name.
 
-INSERT SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Now scroll to lines 1327-1329. You will see a list of 25 values for _slatop_, one for each pft name.
+
+![image](https://github.com/user-attachments/assets/662fd038-cd6c-462e-b77b-2fc2364ab29c)
 
 We are going to modify the the 13th value in this list from a value of 0.03 m2 gC leaf-1 to 0.0165 m2 gC leaf-1. Do this by double clicking the value to edit the text directly. This edit means this parameter is changed for all PARAMETER NAME in future simulations (because location 13 corresponds to PARAMETER NAME). Note that this is a made up value for illustrating the process of changing a parameter. In reality, changing a parameter would be based on established values in literature or field/lab observations.
 
