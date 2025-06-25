@@ -57,6 +57,12 @@ From the dropdown menu you'll select which ELM output variable you want to inves
 
 You can save a csv file of a particular variable by using the to_dataframe.to_csv() method in python - assuming your variable is contained in an array called _vardata_, you can use `vardata.to_dataframe().to_csv("output_filename.csv")`
 
+Feel free to play around with additional scripts to visualize your ELM output :) For example, the script _plot_veg_data.ipynb_ allows you to plot multiple variables related to carbon and nitrogen pools and fluxes over time, with the option to average over user-specified time intervals:
+
+![image](https://github.com/user-attachments/assets/bacefbca-12cf-4020-8e78-84d8c30c2e71)
+
+You can also edit the provided scripts to meet your needs/interests!
+
 # Step 3: Shutting down Jupyter-Lab and freeing up your terminal
 
 When you are finished, click on the File menu in the Jupyter-Lab environment and choose _"Shut down"_ This will stop the web-based environment and free up the terminal window where you started it in Step 1.
