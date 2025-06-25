@@ -13,19 +13,27 @@ Jupyter-Lab exists within the Docker container you've already set up, to use it 
 
 `docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output yuanfornl/elm_simulation_tools:elmlab_3.3.2`
 
-SCREENSHOT SHOWING WHAT THE DIFFERENT PARTS OF THE CODE DO!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/db91a57f-ad46-4a65-b74f-3eeda47b583f)
+
+![image](https://github.com/user-attachments/assets/1db13acc-e421-42bf-ace8-0f64fdabb88a)
+
+![image](https://github.com/user-attachments/assets/88435682-a46b-40bc-bfd1-21662521f5d2)
+
 
 Running this command will start a Jupyter-Lab Docker environment and the terminal window will look like this:
 
-SCREENSHOT OF WHAT IT SHOULD LOOK LIKE HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/15c8b101-a39b-4939-bd3e-9dbd8f73b21c)
+
 
 To access the Jupyter-Lab environment just copy and paste the URL that starts with "http:// 127.0.0.1:8888/lab? token=..." from the terminal window into your browser and hit enter. **Note that each time you start a Jupyter-Lab environment, a unique URL will be generated.**
 
-SCREENSHOT OF WHAT IT SHOULD LOOK LIKE HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/59adba49-2d65-449a-a257-7509201e029c)
+
 
 You should then see a Jupyter-Lab environment in your browser:
 
-SCREENSHOT OF WHAT IT SHOULD LOOK LIKE HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/c41b4087-18d5-476a-b19d-43d5d4903a02)
+
 
 # Step 2: Run provided scripts to look at ELM output
 
