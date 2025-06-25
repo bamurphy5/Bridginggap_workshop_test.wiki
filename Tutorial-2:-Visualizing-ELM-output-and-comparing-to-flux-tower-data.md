@@ -49,7 +49,10 @@ In the _script_ folder, find the notebook _"plot_ELM_variable.ipynb"_. You may n
 ![image](https://github.com/user-attachments/assets/8203adeb-fe63-4c53-b47e-3f5284f4176f)
 
 
-From here, you can follow the tutorial in the python notebook as it takes you through finding model output, choosing a variable to examine from the list of all available variables, and graphing the model output from the transient period.
+From here, you can follow the tutorial in the python notebook as it takes you through finding model output, choosing a variable to examine from the list of all available variables, and graphing the model output from the transient period. Note that the case names from the runs you've completed will automatically populate in the drop down menu, so you can pick whichever one you'd like to view the output from. 
+
+![image](https://github.com/user-attachments/assets/da6b3416-64f6-40d2-8828-e8c39371a2b5)
+
 
 You can save a csv file of a particular variable by using the to_dataframe.to_csv() method in python - assuming your variable is contained in an array called _vardata_, you can use `vardata.to_dataframe().to_csv("output_filename.csv")`
 
