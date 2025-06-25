@@ -80,8 +80,7 @@ The modified _clm_params.txt_ will be used to overwrite _clm_params.nc_ when you
 
 # Step 5: Re-run a transient simulation with the adjusted parameter value
 
-Now that the parameter value for _slatop_ has been modified, we want to rerun the transient simulation with this new parameter in the mix. To do this, locate the terminal window where you ran the last transient restart in step 2. The last message in the terminal should read **"DONE docker ELM runs!"**.
-Copy and paste the following command to restart the simulation using the _restart_trans_run.sh_ command. 
+Now that the parameter value for _slatop_ has been modified, we want to rerun the transient simulation with this new parameter in the mix. To do this, locate the terminal window where you ran the last transient restart in step 2. Copy and paste the following command to restart the simulation using the _restart_trans_run.sh_ command. 
 
 Note that this time we are specifying a new prefix to be assigned to the output (_"Trans_SLA"_) so this run can be differentiated from the earlier transient restart run that used the default prefix (_"Trans"_).
 
