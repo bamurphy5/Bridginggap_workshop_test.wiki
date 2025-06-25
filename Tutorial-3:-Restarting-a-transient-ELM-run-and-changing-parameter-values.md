@@ -82,7 +82,7 @@ The modified _clm_params.txt_ will be used to overwrite _clm_params.nc_ when you
 
 Now that the parameter value for _slatop_ has been modified, we want to rerun the transient simulation for an additional year with this new parameter in the mix. To do this, locate the terminal window where you ran the last transient restart in step 2. Copy and paste the following command to restart the simulation using the _restart_trans_run.sh_ command. 
 
-Note that this time we are specifying a new prefix to be assigned to the output (_"Trans_mod"_) so this run can be differentiated from the earlier transient restart run that used the default prefix (_"Trans"_).
+Note that this time we are specifying a new prefix to be assigned to the output (_"Trans_mod"_) so this run can be differentiated from the earlier transient restart run that used the default prefix (_"Rest_Trans"_).
 
 `docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ yuanfornl/elm_docker2025:latest /bin/bash /scripts/restart_trans_run.sh --transient_years=1 --case_prefix=Trans_mod --site_name=USHa1`
 
