@@ -38,11 +38,12 @@ When ELM is performing a quick run, you will see code moving through your termin
 
 If you navigate to the ELM output directory specified in the above image (/output/cime_run_dirs) within Docker Desktop, you will see three new directories have been created to house your brand new ELM output. The directories follow a consistent naming convention; they use the prefix that was specified when submitting the run (--case_prefix=quick_run) followed by the site ID, and the last part of the directory name indicates which of the three simulation stages the output corresponds to. "*_ICB1850CNRDCTCBC_ad_spinup" is the output from the AD spin-up period, "*_ICB1850CNPRDCTCBC" is the output from the regular spin-up period, and "*_ICB20TRCNPRDCTCBC" is the output from the transient period. 
 
-![image](https://github.com/user-attachments/assets/b0cd2410-8d49-48e3-a43c-7aebc2667390)
+![image](https://github.com/user-attachments/assets/75701351-5194-41c3-829b-65f3a4a010ba)
+
 
 If you navigate into the transient output directory (/output/cime_run_dirs/quick_run_AK-BEOG_ICB20TRCNPRDCTCBC/run) and scroll down, you'll see a netcdf output file for each year of the transient simulation (in the red box below), this is what we will use for Tutorial 2. 
 
-![image](https://github.com/user-attachments/assets/2112dc72-74aa-4f16-9d69-f6f92cb0de47)
+![image](https://github.com/user-attachments/assets/fbf9281a-d42c-4b70-bcb7-8c3caaf06e60)
 
 
 # Option 2: Regular run (~2+ hours/site)
