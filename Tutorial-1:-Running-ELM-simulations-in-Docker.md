@@ -41,7 +41,7 @@ If you navigate to the ELM output directory specified in the above image (/outpu
 ![image](https://github.com/user-attachments/assets/75701351-5194-41c3-829b-65f3a4a010ba)
 
 
-If you navigate into the transient output directory (/output/cime_run_dirs/quick_run_AK-BEOG_ICB20TRCNPRDCTCBC/run) and scroll down, you'll see a netcdf output file for each year of the transient simulation (in the red box below), this is what we will use for Tutorial 2. 
+If you navigate into the transient output directory (/output/cime_run_dirs/quick_run_US-Ha1_ICB20TRCNPRDCTCBC/run) and scroll down, you'll see a netcdf output file for each year of the transient simulation (in the red box below), this is what we will use for Tutorial 2. 
 
 ![image](https://github.com/user-attachments/assets/fbf9281a-d42c-4b70-bcb7-8c3caaf06e60)
 
