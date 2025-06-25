@@ -19,14 +19,14 @@ Below is a breakdown of what each part of the code above is doing.
 
 ![image](https://github.com/user-attachments/assets/99e8bcf6-7f94-4475-8946-ad14167b22fc)
 
+![image](https://github.com/user-attachments/assets/68f0c008-c8c7-4ce9-a909-8c4d6bfcf537)
 
-![image](https://github.com/user-attachments/assets/f5158405-6aa7-4048-9b54-657ddbb9a990)
+![image](https://github.com/user-attachments/assets/01d70681-d40e-47e4-b5ec-9d79566d174c)
 
-![image](https://github.com/user-attachments/assets/aaf258c8-baa6-4bfb-935e-1c1be8a655b6)
+![image](https://github.com/user-attachments/assets/d467a0fa-060e-4cd5-baea-894749c751a9)
 
-![image](https://github.com/user-attachments/assets/134b394e-c67a-4e7a-a1ad-93f2720e977a)
 
-The example code provided submits a simulation for the **Barrow Environmental Observatory (BEO) site (--site_name=beo)**, if you want to submit a run for one of the other FLUXNET sites you'll need to adjust the site_name tag.
+The example code provided submits a simulation for the Harvard Forest EMS Tower Site (US-Ha1) (--site_name=USHa1), if you want to submit a run for one of the other FLUXNET sites you'll need to adjust the site_name tag.
 * For simulations at the [ARM Southern Great Plains Site (US-ARM)](https://fluxnet.org/sites/siteinfo/US-ARM): --site_name=USARM
 * For simulations at the [Santarem-Km67-Primary Forest Site (BR-Sa1)](https://fluxnet.org/sites/siteinfo/BR-Sa1): --site_name=BRSa1
 * For simulations at the [Harvard Forest EMS Tower Site (US-Ha1)](https://fluxnet.org/sites/siteinfo/US-Ha1): --site_name=USHa1
@@ -36,7 +36,7 @@ When ELM is performing a quick run, you will see code moving through your termin
 
 ![image](https://github.com/user-attachments/assets/af761306-a5c4-4942-a556-fbe55b765b5f)
 
-If you navigate to the ELM output directory specified in the above image (/output/cime_run_dirs) within Docker Desktop, you will see three new directories have been created to house your brand new ELM output. The directories follow a consistent naming convention; they use the prefix that was specified when submitting the run (--case_prefix=quick_run) followed by the site ID (--site_name=beo was specified, but OLMT internally matches the site tag 'beo' to a longer site name 'AK-BEOG'), and the last part of the directory name indicates which of the three simulation stages the output corresponds to. "*_ICB1850CNRDCTCBC_ad_spinup" is the output from the AD spin-up period, "*_ICB1850CNPRDCTCBC" is the output from the regular spin-up period, and "*_ICB20TRCNPRDCTCBC" is the output from the transient period. 
+If you navigate to the ELM output directory specified in the above image (/output/cime_run_dirs) within Docker Desktop, you will see three new directories have been created to house your brand new ELM output. The directories follow a consistent naming convention; they use the prefix that was specified when submitting the run (--case_prefix=quick_run) followed by the site ID, and the last part of the directory name indicates which of the three simulation stages the output corresponds to. "*_ICB1850CNRDCTCBC_ad_spinup" is the output from the AD spin-up period, "*_ICB1850CNPRDCTCBC" is the output from the regular spin-up period, and "*_ICB20TRCNPRDCTCBC" is the output from the transient period. 
 
 ![image](https://github.com/user-attachments/assets/b0cd2410-8d49-48e3-a43c-7aebc2667390)
 
@@ -61,7 +61,7 @@ Scroll through the code above and see if you can piece out how different the ad_
 
 ## Nice work!
 
-You've now completed quick, intermediate, and regular duration ELM simulations. Looking in Docker Desktop, you should be able to see that a volume has been generated for each simulation. INCLUDE A SCREENSHOT OF THIS HERE!!!!!!!!! Next, we'll take a look at the model output from these simulations using Jupyter Lab notebooks. 
+You've now completed quick, intermediate, and regular duration ELM simulations. Looking in Docker Desktop, you should be able to see that a volume has been generated for each simulation. Next, we'll take a look at the model output from these simulations using Jupyter-Lab notebooks. 
 
 Click [HERE](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-2:-Visualizing-ELM-output-and-comparing-to-flux-tower-data) to progress to Tutorial 2. 
 
