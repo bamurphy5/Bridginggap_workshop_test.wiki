@@ -24,7 +24,7 @@ Once the additional years have been simulated, your terminal will display the me
 
 # Step 3: Examine your new transient output
 
-In your terminal window run the following following command to start communication between Docker and Jupyter-Lab notebook.
+Open a NEW terminal window (but don't close the old one) and run the following following command to start communication between Docker and Jupyter-Lab notebook.
 
 `docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 yuanfornl/elm_simulation_tools:elmlab_3.3.2`
 
@@ -32,7 +32,7 @@ When this code has run successfully, the terminal window will provide two URLs, 
 
 In Jupyter-Lab notebook, navigate to the scripts folder in the left-hand menu, and double click to open the notebook _"plot_ELM_variable_2D.ipynb"_ 
 
-In the main Jupyter-Lab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the Jupyter-Lab notebook to plot a selected variable from your new transient run. Note that there are a few dropdown menus in the Jupyter-Lab notebook that allow you to to select output from different simulation runs, look at data for all PFTs combined or individually, and choose specific years of transient data as well as specific output variables to explore.
+In the main Jupyter-Lab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the Jupyter-Lab notebook to plot a selected variable from your new transient run (Rest_Trans case prefix). Note that there are a few dropdown menus in the Jupyter-Lab notebook that allow you to to select output from different simulation runs, look at data for all PFTs combined or individually, and choose specific years of transient data as well as specific output variables to explore. Variables in the drop down menu that end in "_vr" are vertically resolved, meaning they are output for each soil layer simulated by ELM.
 
 # Step 4: Change a parameter value
 
