@@ -14,9 +14,13 @@ Run the following code in the terminal window:
 
 `docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ yuanfornl/elm_docker2025:latest /bin/bash /scripts/restart_trans_run.sh --transient_years=16 --case_prefix=Rest_Trans --site_name=USHa1`
 
-SCREENSHOT SHOWING WHAT EACH PART OF THIS CODE IS DOING!!!!!!!!!!!!!!!!!
 
-The above command is to run ELM at just one of our four FLUXNET sites (US-Ha1). If you're working with one of the other sites you'll need to change `--site_name` to match the site that you're working with, and you'll also need to change the restart file name that gets called with the `--init_ncfile` tag. 
+The above command is to run ELM at just one of our four FLUXNET sites (US-Ha1). If you're working with one of the other sites you'll need to change `--site_name` to match the site that you're working with
+
+Once the additional years have been simulated, your terminal will display the message "CASE RUN HAS FINISHED"
+
+![image](https://github.com/user-attachments/assets/b2c4d0f3-5fa3-466d-a132-3229d081af6b)
+
 
 # Step 3: Examine your new transient output
 
