@@ -39,20 +39,14 @@ You should then see a Jupyter-Lab environment in your browser:
 
 After your notebook environment starts in your browser, you can open and run different notebook scripts that have been included in the container. You can find example scripts on the "scripts" folder on the left of the screen, e.g.
 
-SCREENSHOT OF WHAT IT SHOULD LOOK LIKE HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/7217ddb5-59df-49da-9f01-8111138c60fd)
+
 
 In the _script_ folder, find the notebook _"plot_ELM_variable.ipynb"_. You may need to expand the sidebar menu using your cursor so that you can read the full names of the notebooks listed. You can double click on the notebook script to open it in the viewer on the right. You will see a document open in the workspace that says "An example of reading in and plotting one variable from ELM output" and features the NGEE Arctic logo.
 
-SCREENSHOT OF WHAT IT SHOULD LOOK LIKE HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/26e115e3-cfa0-42b6-ab9b-fdb7ffae2564)
 
-At this screen shown below there are a few details worth pointing out to help you navigate this tool. These are highlighted using colored arrows in the screenshot below.
-
-SCREENSHOT OF WHAT IT SHOULD LOOK LIKE HERE WITH ANNOTATIONS!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-* Run Button (green arrow): Hitting this run button will activate the portion of the document currently selected by the blue sidebar. If the portion of the document is a code box, the code will be run
-* Blue sidebar (blue arrow): This sidebar shows your current place in the document and it will move downward each time you hit "run"
-* Running code dot (pink arrow): this dot shows up when code is currently being run. If you hit the run button and it seems like nothing happened, check to see if this dot is still present. If so, give your computer a minute to think. The dot disappears when it is done.
-* Code box (orange arrow): The text in this box is python code. Anything with "#" is commented out, ie that text does not "do" anything but provides notes and context for organizing the code. In the active code portions of the text, different text colors are used to differentiate different parts of the code (function types, different kinds of input, etc).
+![image](https://github.com/user-attachments/assets/8203adeb-fe63-4c53-b47e-3f5284f4176f)
 
 
 From here, you can follow the tutorial in the python notebook as it takes you through finding model output, choosing a variable to examine from the list of all available variables, and graphing the model output from the transient period.
