@@ -92,30 +92,27 @@ Note that this time we are specifying a new prefix to be assigned to the output 
 * Click the circular arrow button near the run button to restart the kernel. This will allow the notebook to restart communication with docker and access the new simulation data you just produced.
 * This time, you will want to select the output data from the simulation we just ran with a new _slatop_ parameter value. Remember that this will have the prefix "Trans_mod" since we specified that in the transient restart command.
 * Click around and explore some of the output variables to see how they were impacted by this change by alternating between the output from the original transient simulation and the new SLA transient run simulation. Make sure that whenever you change a dropdown menu option or a radio button, you do so when the blue progress bar was ABOVE the section of code you are choosing a new option for. If you hit run, the blue sidebar moves down, and the "old" section for the dropdown menu or the radio button shows up again then the code did not run with your new selection in place. Reselect and hit run again. If your run button disappears in the Jupyter-Lab notebook (annoying bug that we have noticed occasionally creeps in) then you should go to the menu button and select _"run selected cells"_ or _"run selected cell and all cells below"_ depending on whether you want to progress forward by one step or move through to the end of the notebook.
-* The default output variable to look at is _GPP_ but another interesting one to explore is _TLAI_ (total projected leaf area index).
-__If we put these graphs side by side, we can see what differed between the two simulations. 
+* The default output variable to look at is _GPP_ but feel free to explore other variables (_TLAI_, total projected leaf area index, can be a good one). If we put these graphs side by side, we can see what differed between the two simulations. 
 
-_GPP_ of PFT NAME HERE!!!!! (green line) was slightly higher with the SLA parameter value change:
+_GPP_ of broadleaf_deciduous_temperate_tree (orange line) was less variable with the SLA parameter value change:
 
-INSERT SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/4a66518b-2536-40c9-8927-12a84632d004)
 
-TLAI of PFT NAME HERE!!!!! (green line again) was much lower following the SLA parameter value change:
-
-INSERT SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 # Step 6: Save the modified parameter file so you know what you changed!
 
 * Back in Docker Desktop, navigate to the _Volumes_ tab in the left-hand menu. Open the _elmwork_ folder.
-* In the list of containers listed under _"In Use"_ one should be have a green container symbol, indicating that it is active.
-* Select the _"data"_ tab at the top of the container list. This should give you a folder named _US-Ha1_ that you can click to open. You should see a list of files that look like this:
+* In the list of containers listed under _"Container in-use"_ one should be have a green container symbol, indicating that it is active.
 
-INSERT SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/cb1ccf3a-5fcd-4ab5-90d6-2abaad56e8f6)
 
-* Click on the file named _clm_params.txt_ and three dots should show up on the far right (past the filesize). Click the three dots and select _"Save as..."_. Choose an appropriate location and filename to keep track of your work. You can see how tracking changes to the model and simulation output is an important part of keeping a clean and productive workflow going... the model output is only valuable as long as you know how it was produced!
+* Select the _"Stored data"_ tab at the top of the container list. This should give you a folder named _US-Ha1_ that you can click to open. You should see a list of files. Right click on the file named _clm_params.txt_ and select _"Save as..."_. Choose an appropriate location and filename to keep track of your work. You can see how tracking changes to the model and simulation output is an important part of keeping a clean and productive workflow going... the model output is only valuable as long as you know how it was produced!
+
+![image](https://github.com/user-attachments/assets/87108343-de59-47f9-b7dd-1d713ad5e1b8)
 
 ## Nice work!
 
-You've now learned how to restart a transient ELM run and change parameter values. Next, we'll compare our parameterized ELM output to tower data and evaluate model performance.
+You've now learned how to restart a transient ELM run and change parameter values. Next, we'll compare our ELM output to tower data and evaluate model performance.
 
 Click [HERE](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-4:-Comparing-parameterized-ELM-output-to-tower-data-and-evaluating-model-performance) to progress to Tutorial 4.
 
