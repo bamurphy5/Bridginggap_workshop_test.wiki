@@ -15,7 +15,7 @@ Run the following code in the terminal window:
 `docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ yuanfornl/elm_docker2025:latest /bin/bash /scripts/restart_trans_run.sh --transient_years=16 --case_prefix=Rest_Trans --site_name=USHa1`
 
 
-The above command is to run ELM at just one of our four FLUXNET sites (US-Ha1). If you're working with one of the other sites you'll need to change `--site_name` to match the site that you're working with
+The above command is to run ELM at just one of our four FLUXNET sites (US-Ha1). If you're working with one of the other sites you'll need to change `--site_name` to match the site that you're working with, additional site names can be found [here](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-1:-Running-ELM-simulations-in-Docker). 
 
 Once the additional years have been simulated, your terminal will display the message "CASE RUN HAS FINISHED"
 
