@@ -2,7 +2,7 @@ For some purposes we might not necessarily need to run ELM simulations with the 
 
 # Step 1: Set up a new workspace volume
 
-Make a new workspace volume named "elmwork" by running the following code in a terminal window
+Make a new workspace volume named "elmwork" by running the following code in a terminal window (or you can directly create the volume in Docker Desktop following step 3 [here](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Instructions-for-setting-up-ELM-Docker)).
 
 `docker volume create elmwork`
 
