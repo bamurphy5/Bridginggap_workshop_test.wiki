@@ -51,11 +51,11 @@ This tutorial walks through the steps involved in running an ELM point simulatio
 
 Tutorial 1: [Running ELM simulations in Docker](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-1:-Running-ELM-simulations-in-Docker) 
 
-## **Tutorial 2:** Visualizing ELM output and comparing to flux tower data
+## **Tutorial 2:** Visualizing ELM output
 
 This tutorial contains instructions for opening Jupyter-Lab in Docker, analyzing ELM output, and comparing to eddy covariance flux tower data using a series of provided scripts. Click the link below to access Tutorial 2.
 
-Tutorial 2: [Visualizing ELM output and comparing to flux tower data](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-2:-Visualizing-ELM-output-and-comparing-to-flux-tower-data) 
+Tutorial 2: [Visualizing ELM output and comparing to flux tower data](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-2:-Visualizing-ELM-output) 
 
 ## **Tutorial 3:** Restarting a transient ELM run and changing parameter values
 
