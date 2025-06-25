@@ -69,9 +69,10 @@ Now scroll to lines 1327-1329. You will see a list of 25 values for _slatop_, on
 
 ![image](https://github.com/user-attachments/assets/662fd038-cd6c-462e-b77b-2fc2364ab29c)
 
-We are going to modify the the 13th value in this list from a value of 0.03 m2 gC leaf-1 to 0.0165 m2 gC leaf-1. Do this by double clicking the value to edit the text directly. This edit means this parameter is changed for all PARAMETER NAME in future simulations (because location 13 corresponds to PARAMETER NAME). Note that this is a made up value for illustrating the process of changing a parameter. In reality, changing a parameter would be based on established values in literature or field/lab observations.
+We are going to modify the the 8th value in this list from a value of 0.03 m2 gC leaf-1 to 0.0165 m2 gC leaf-1. Do this by double clicking the value to edit the text directly. This edit means this parameter is changed for all broadleaf_deciduous_temperate_tree in future simulations (because location 8 corresponds to broadleaf_deciduous_temperate_tree). Note that this is a made up value for illustrating the process of changing a parameter. In reality, changing a parameter would be based on established values in literature or field/lab observations.
 
-INSERT SCREENSHOT HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![image](https://github.com/user-attachments/assets/261ca10a-4eef-47e0-9496-b645b10e65d4)
+
 
 Jupyter-Lab will automatically save this modified version of clm_params.text. To be safe though, you can also go to File and select "save text."
 
