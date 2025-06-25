@@ -76,7 +76,7 @@ We are going to modify the the 8th value in this list from a value of 0.03 m2 gC
 
 Jupyter-Lab will automatically save this modified version of clm_params.text. To be safe though, you can also go to File and select "save text."
 
-The modified modified clm_params.txt will be used to overwrite clm_params.nc when you next run OLMT (OLMT requires .nc files).
+The modified _clm_params.txt_ will be used to overwrite _clm_params.nc_ when you next run OLMT (OLMT requires .nc files, it was just exported to a .txt file for easy viewing/editing).
 
 # Step 5: Re-run a transient simulation with the adjusted parameter value
 
