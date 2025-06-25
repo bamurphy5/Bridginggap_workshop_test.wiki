@@ -17,7 +17,8 @@ The simulations are controlled by a wrapper script that utilizes OLMT, developed
 
 Below is a breakdown of what each part of the code above is doing.
 
-![image](https://github.com/user-attachments/assets/e8a2cfb1-4fe3-4443-8d37-ccb404091a71)
+![image](https://github.com/user-attachments/assets/99e8bcf6-7f94-4475-8946-ad14167b22fc)
+
 
 ![image](https://github.com/user-attachments/assets/f5158405-6aa7-4048-9b54-657ddbb9a990)
 
