@@ -43,7 +43,7 @@ Step-by-step instructions for installing Docker Desktop and setting up your Dock
 
 # Workshop Tutorials
 
-The modeling component of this workshop includes four hands-on tutorials: 1) Running ELM simulations in Docker, 2) Visualizing ELM output, 3) Restarting a transient ELM run and changing parameter values, and 4) Comparing parameterized ELM output to tower data and evaluating changes.
+The modeling component of this workshop includes three hands-on tutorials: 1) Running ELM simulations in Docker, 2) Visualizing ELM output, 3) Restarting a transient ELM run and changing parameter values. Comparing ELM output to tower data before and after parameterization is included in the eddy covariance flux focused tutorials (https://github.com/YujieLiu666/FCC_workshop_flux_test).
 
 ## **Tutorial 1:** Running ELM simulations in Docker
 
@@ -62,12 +62,6 @@ Tutorial 2: [Visualizing ELM output](https://github.com/bamurphy5/Bridginggap_wo
 This tutorial walks through how to restart an ELM run from previously generated history files to simulate a new transient period, and how to modify parameter values in ELM. Click the link below to access Tutorial 3.
 
 Tutorial 3: [Restarting a transient ELM run and changing parameter values](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-3:-Restarting-a-transient-ELM-run-and-changing-parameter-values)
-
-## **Tutorial 4:** Comparing parameterized ELM output to tower data and evaluating model performance
-
-This tutorial expands on Tutorial 2 to compare ELM output from simulations with adjusted parameter values to default ELM output and flux tower data, as well as conducting basic model evaluation. Click the link below to access Tutorial 4. 
-
-Tutorial 4: [Comparing parameterized ELM output to tower data and evaluating model performance](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-4:-Comparing-parameterized-ELM-output-to-tower-data-and-evaluating-model-performance) 
 
 
 ***
