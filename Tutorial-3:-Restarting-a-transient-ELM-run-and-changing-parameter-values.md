@@ -114,8 +114,6 @@ _GPP_ of broadleaf_deciduous_temperate_tree (orange line) was less variable with
 
 You've now learned how to restart a transient ELM run and change parameter values. Next, we'll compare our ELM output to tower data and evaluate model performance.
 
-Click [HERE](https://github.com/bamurphy5/Bridginggap_workshop_test/wiki/Tutorial-4:-Comparing-parameterized-ELM-output-to-tower-data-and-evaluating-model-performance) to progress to Tutorial 4.
-
 
 
 
