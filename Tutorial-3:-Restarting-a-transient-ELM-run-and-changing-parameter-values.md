@@ -88,7 +88,7 @@ Note that this time we are specifying a new prefix to be assigned to the output 
 
 # Step 6: Visualizing the newly simulated ELM output
 
-* In the browser window that has the Jupyter-Lab environment open, go to the notebook _"Plot_ELM_variable_2D.ipynb"_ again.
+* In the browser window that has the Jupyter-Lab environment open, go to the notebook _"Plot_ELM_compare_cases.ipynb"_ again.
 * Click the circular arrow button near the run button to restart the kernel. This will allow the notebook to restart communication with docker and access the new simulation data you just produced.
 * This time, you will want to select the output data from the simulation we just ran with a new _slatop_ parameter value. Remember that this will have the prefix "Trans_mod" since we specified that in the transient restart command.
 * Click around and explore some of the output variables to see how they were impacted by this change by alternating between the output from the original transient simulation and the new SLA transient run simulation. Make sure that whenever you change a dropdown menu option or a radio button, you do so when the blue progress bar was ABOVE the section of code you are choosing a new option for. If you hit run, the blue sidebar moves down, and the "old" section for the dropdown menu or the radio button shows up again then the code did not run with your new selection in place. Reselect and hit run again. If your run button disappears in the Jupyter-Lab notebook (annoying bug that we have noticed occasionally creeps in) then you should go to the menu button and select _"run selected cells"_ or _"run selected cell and all cells below"_ depending on whether you want to progress forward by one step or move through to the end of the notebook.
@@ -96,10 +96,10 @@ Note that this time we are specifying a new prefix to be assigned to the output 
 
 _GPP_ of broadleaf_deciduous_temperate_tree (orange line) was less variable with the SLA parameter value change:
 
-![image](https://github.com/user-attachments/assets/4a66518b-2536-40c9-8927-12a84632d004)
+<img width="467" height="298" alt="ModelParam_tutorial3_step6" src="https://github.com/user-attachments/assets/3a5293ba-df28-4f48-8d43-78f6e678ed07" />
 
 
-# Step 6: Save the modified parameter file so you know what you changed!
+# Step 7: Save the modified parameter file so you know what you changed!
 
 * Back in Docker Desktop, navigate to the _Volumes_ tab in the left-hand menu. Open the _elmwork_ folder.
 * In the list of containers listed under _"Container in-use"_ one should be have a green container symbol, indicating that it is active.
